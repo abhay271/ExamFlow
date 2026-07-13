@@ -5,7 +5,8 @@ OpenAI creds:
 
 gpt-4o (version:2024-11-20)
 endpoint : https://ai-graphitestorm8466ai385706727975.openai.azure/
-api key :  [REDACTED_USE_AZURE_OPENAI_API_KEY]
+API key: read from the `AZURE_OPENAI_API_KEY` environment variable; never commit the key.
+
 Key Actions:
    
 
